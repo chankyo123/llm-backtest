@@ -11,6 +11,34 @@ Core idea:
 
 > ⚠️ Educational/research use only. Not investment advice.
 
+---
+
+## Performance Snapshot (Example Run)
+
+Strategy version: **V27 “Beast & Hibernation”**  
+Assumptions: **0.2% fee per trade**, initial capital **$100**, years **2022–2024**.
+
+**Aggregate (2022–2024)**
+- Final Balance: **$552.05**
+- Total Return: **+452.05%**
+- Sharpe Ratio: **1.26**
+- Max Drawdown: **-33.43%**
+
+**By Year**
+| Year | Return | Sharpe | Max Drawdown |
+|---:|---:|---:|---:|
+| 2022 | 29.40% | 0.65 | -33.43% |
+| 2023 | 148.09% | 1.92 | -15.88% |
+| 2024 | 71.96% | 1.28 | -18.20% |
+
+**PnL Attribution (2022–2024)**
+- Top contributors: **MSTR (+232)**, **COIN (+185)**, **NVDA (+166)**  
+- Largest detractors: **SHOP (-71)**, **SPY (-25)**
+
+> Note: Metrics reflect the current implementation (event-driven marking, Wikipedia Current Events proxy for news, and LLM decision caching). For strict auditability, pin package versions and preserve the cache file used in the run.
+
+---
+
 ## Quickstart
 
 ### 1) Install
